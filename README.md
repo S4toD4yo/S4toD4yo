@@ -1,5 +1,5 @@
 # Satoriya Kobayashi
-I'm [Sato](https://www.linkedin.com/in/satoriya-kobayashi-81b084286/), a UI/UX Designer & Front-End Developer.
+I'm [Sato](https://www.linkedin.com/in/satoriya-kobayashi-81b084286/), a UI/UX Designer & a Full Stack Developer.
 
 I design and build whatever comes to mind.
 
